@@ -7,7 +7,7 @@
 | **Stack** | Native Win32 virtual `SysListView32` (`winsafe` + `LVS_OWNERDATA`) | Pure-Rust `iced 0.14` (`wgpu` + `tiny-skia` software fallback) |
 | **Platforms** | Windows (`x86_64`) | Windows, Linux, macOS |
 | **Tool Categories** | `cmd`, `audio`, `display`, `desktop` (all 22 utilities) | Category/tool switcher with offline EDID/font/hotkey support |
-| **Filtering & Detail** | `GetNir` filter bar, sortable columns, detail JSON + raw hex pane | Paginated `IcedDataGrid`, filter bar, JSON/hex inspector |
+| **Filtering & Detail** | `GuapQuery` filter bar, sortable columns, detail JSON + raw hex pane | Paginated `IcedDataGrid`, filter bar, JSON/hex inspector |
 | **Exports** | 7-format `guap-export` + SHA-256/512 `--custody` sidecar | Identical 7-format export bundle + custody digest |
 
 ```powershell

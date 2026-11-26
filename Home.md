@@ -11,7 +11,7 @@ Welcome to the official documentation hub for **`winctl2rust` (`v0.1.0`)** — a
 
 ## Core Design Goals
 
-1. **Zero DLL Injection or External API Hooking:** Replaces `SysExporter` via `LVM_GETITEMW`/`TVM_GETITEMW`, `RunFromProcess` via `PROC_THREAD_ATTRIBUTE_PARENT_PROCESS`, and `Volumouse` via `WM_INPUT`/`WH_MOUSE_LL` with zero `CreateRemoteThread`, Detours, or DLL injection.
+1. **Zero DLL Injection or External API Hooking:** Replaces legacy control utilities (`LVM_GETITEMW`/`TVM_GETITEMW` control export, `PROC_THREAD_ATTRIBUTE_PARENT_PROCESS` child spawn, and `WM_INPUT`/`WH_MOUSE_LL` audio wheel bindings) with zero `CreateRemoteThread`, Detours, or DLL injection.
 2. **Defense-in-Depth Mutation Gates:** Every mutating command requires `--dry-run` (for safe preview) or `--allow-mutating --confirm-destructive`; MCP defaults strictly to `PolicyMode::ReadOnlyOnly` (`-32003` refusal for mutating tools without policy opt-in + confirmation).
 3. **Pure-Rust Offline Parsers Included:** Inspect offline VESA EDID 1.3/1.4 + CEA-861 `.bin`/`.hex`/`.reg` dumps, `.lnk` hotkeys, OpenType `.ttf`/`.otf`/`.ttc` fonts, and clipboard archives on Linux/macOS/Windows without live hardware.
 4. **Tamper-Evident Audit Trails (`guap-export`):** All table outputs and action logs support 7 deterministic export formats (`csv`, `tsv`, `json`, `jsonl`, `html`, `html-vertical`, `markdown`) plus `--custody` SHA-256/SHA-512 sidecars.
@@ -22,7 +22,7 @@ Welcome to the official documentation hub for **`winctl2rust` (`v0.1.0`)** — a
 
 - **[Architecture](Architecture)** — 10-crate workspace layout (`core`, `cmd`, `audio`, `display`, `desktop`, `report`, `mcp`, `cli`, `win32`, `iced`) and `unsafe_code` policy boundaries.
 - **[Non-Hooking Automation & 22-Tool Matrix](Non-Hooking-Automation-and-22-Tool-Matrix)** — Complete catalog of all 22 tools across `cmd`, `audio`, `display`, and `desktop`, with risk classifications (`ReadOnly`, `Mutating`, `PrivilegedMutating`).
-- **[CLI Reference](CLI-Reference)** — Global policy flags (`--dry-run`, `--allow-mutating`, `--confirm-destructive`), `GetNir` filtering, pagination, and all commands.
+- **[CLI Reference](CLI-Reference)** — Global policy flags (`--dry-run`, `--allow-mutating`, `--confirm-destructive`), `GuapQuery` filtering, pagination, and all commands.
 - **[Dual-GUI Guide (Win32 & Iced)](Dual-GUI-Guide)** — `winctl2rust-win32` and `winctl2rust-iced` usage and controls.
 - **[GUI Framework Decision & Comparison](GUI-Framework-Decision-and-Comparison)** — Tradeoffs between WinSafe Win32 and Iced `0.14`.
 - **[MCP Server Guide](MCP-Server-Guide)** — JSON-RPC 2.0 `stdio` setup (`2024-11-05`) and all 40 MCP tools (`24` ro + `16` mut).

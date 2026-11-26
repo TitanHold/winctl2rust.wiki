@@ -5,10 +5,10 @@
 ```mermaid
 flowchart LR
     CORE["winctl2rust-core<br/>Policy Gates, Tool Catalog,<br/>Custody Helpers"]
-    CMD["winctl2rust-cmd<br/>NirCmd DSL, AdvancedRun,<br/>RunFromProcess, AtNow"]
-    AUDIO["winctl2rust-audio<br/>CoreAudio View, svcl,<br/>AppAudioConfig, Volumouse"]
-    DISP["winctl2rust-display<br/>MultiMonitor, DDC/CI,<br/>MonitorInfo, DumpEDID"]
-    DESK["winctl2rust-desktop<br/>GUIProp, WinLister, WinExplorer, SysExporter,<br/>Clipboard, HotKeys, Keys, Fonts, WebCam"]
+    CMD["winctl2rust-cmd<br/>Script DSL, Launch Profiles,<br/>Parent-Process Spawn, Task Delay Scheduler"]
+    AUDIO["winctl2rust-audio<br/>CoreAudio View, Audio Ctl,<br/>App Audio Config, Audio Wheel"]
+    DISP["winctl2rust-display<br/>Multi-Monitor Topology, DDC/CI,<br/>Display Info, EDID Parser"]
+    DESK["winctl2rust-desktop<br/>Window Props, Window Lister, HWND Tree, Control Export,<br/>Clipboard, Hotkeys, Keys, Fonts, Camera"]
     REP["winctl2rust-report<br/>guap-export Bundling & Custody Sidecars"]
     MCP["winctl2rust-mcp<br/>40 MCP Endpoints (24 ro + 16 mut)"]
     CLI["winctl2rust-cli<br/>CLI + Policy Dispatcher + GUI Launcher"]
