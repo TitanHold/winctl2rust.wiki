@@ -3,7 +3,7 @@
 Welcome to the official documentation hub for **`winctl2rust` (`v0.1.0`)** — a **22-tool pure-Rust, strictly non-hooking Windows command automation (`cmd`), CoreAudio control (`audio`), multi-monitor & EDID/DDC (`display`), and desktop/HWND/clipboard/camera suite (`desktop`)**, exposing **40 policy-gated MCP endpoints (`24` read-only + `16` mutating)** alongside Dual Native GUIs (`winctl2rust-win32` & `winctl2rust-iced`).
 
 - **Repository:** <https://github.com/adpaolucci/winctl2rust>
-- **Ecosystem Hub:** <https://winctl2rust.guap.ca>
+- **Ecosystem Hub:** <https://guap.ca/winctl2rust/>
 - **Current Version:** `0.1.0` (`Rust 2024 Edition`, 10 crates, integrated with `guap-kit`)
 - **License:** Apache-2.0
 

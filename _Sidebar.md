@@ -21,6 +21,6 @@
 
 ### Project Links
 - [Main Repository](https://github.com/adpaolucci/winctl2rust)
-- [Project Hub (`guap.ca`)](https://winctl2rust.guap.ca)
+- [Project Hub (`guap.ca`)](https://guap.ca/winctl2rust/)
 - [Releases & Checksums](https://github.com/adpaolucci/winctl2rust/releases)
 - [Security Advisories](https://github.com/adpaolucci/winctl2rust/security)
