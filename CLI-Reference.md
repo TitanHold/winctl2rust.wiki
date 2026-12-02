@@ -27,7 +27,7 @@
 - **`display`** — `monitors`, `ddc`, `info`, `edid`
 - **`desktop`** — `props`, `windows`, `tree`, `ctrl-export`, `clipboard`, `clip-hist`, `hotkeys`, `keys`, `fonts`, `webcam`
 - **`export`** — Export any single tool or category/suite bundle with SHA-256/SHA-512 custody sidecars
-- **`mcp`** — Run policy-gated JSON-RPC 2.0 `stdio` MCP server or print the 40-tool manifest (`mcp --tools`)
+- **`mcp`** — Run policy-gated JSON-RPC 2.0 `stdio` MCP server (`mcp --rollback-dir <PATH>`, `--allow-mutating`, `--dry-run-only`) or print the 40-tool manifest (`mcp --tools`). Standalone **`winctl2rust-mcp`** supports the same `--rollback-dir <PATH>`, `--allow-mutating`, `--dry-run-only`, and `--tools` flags.
 - **`gui`** — Launch native Win32 (`winctl2rust-win32`) or cross-platform Iced (`winctl2rust-iced`) GUI
 - **`catalog`** — List all 22 built-in tools and their capabilities
 

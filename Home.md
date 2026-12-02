@@ -12,7 +12,7 @@ Welcome to the official documentation hub for **`winctl2rust` (`v0.1.0`)** — a
 ## Core Design Goals
 
 1. **Zero DLL Injection or External API Hooking:** Replaces legacy control utilities (`LVM_GETITEMW`/`TVM_GETITEMW` control export, `PROC_THREAD_ATTRIBUTE_PARENT_PROCESS` child spawn, and `WM_INPUT`/`WH_MOUSE_LL` audio wheel bindings) with zero `CreateRemoteThread`, Detours, or DLL injection.
-2. **Defense-in-Depth Mutation Gates:** Every mutating command requires `--dry-run` (for safe preview) or `--allow-mutating --confirm-destructive`; MCP defaults strictly to `PolicyMode::ReadOnlyOnly` (`-32003` refusal for mutating tools without policy opt-in + confirmation).
+2. **Defense-in-Depth Mutation Gates & Rollback:** Every mutating command requires `--dry-run` (for safe preview) or `--allow-mutating --confirm-destructive`; MCP defaults strictly to `PolicyMode::ReadOnlyOnly` (`-32003` refusal evaluated ahead of `-32602` JSON Schema validation), advertises `capabilities.experimental.guapRollback = true`, supports `--rollback-dir <PATH>`, implements **14** compensating `guap/rollback` handlers (**2** irreversible actions fail closed), and performs mid-flight recovery across `cmd_script`, `audio_wheel`, `desktop_clip_hist_control` (`capture_current`), and `display_monitors_apply`.
 3. **Pure-Rust Offline Parsers Included:** Inspect offline VESA EDID 1.3/1.4 + CEA-861 `.bin`/`.hex`/`.reg` dumps, `.lnk` hotkeys, OpenType `.ttf`/`.otf`/`.ttc` fonts, and clipboard archives on Linux/macOS/Windows without live hardware.
 4. **Tamper-Evident Audit Trails (`guap-export`):** All table outputs and action logs support 7 deterministic export formats (`csv`, `tsv`, `json`, `jsonl`, `html`, `html-vertical`, `markdown`) plus `--custody` SHA-256/SHA-512 sidecars.
 
