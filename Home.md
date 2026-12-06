@@ -1,5 +1,7 @@
 # `winctl2rust` Project Wiki
 
+> **Status: Active Development — Not Ready for Public Use.** This project is under active pre-release development; APIs, CLI flags, schemas, and packaging may change without notice.
+
 Welcome to the official documentation hub for **`winctl2rust` (`v0.1.0`)** — a **22-tool pure-Rust, strictly non-hooking Windows command automation (`cmd`), CoreAudio control (`audio`), multi-monitor & EDID/DDC (`display`), and desktop/HWND/clipboard/camera suite (`desktop`)**, exposing **40 policy-gated MCP endpoints (`24` read-only + `16` mutating)** alongside Dual Native GUIs (`winctl2rust-win32` & `winctl2rust-iced`).
 
 - **Repository:** <https://github.com/adpaolucci/winctl2rust>
