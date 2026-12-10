@@ -20,7 +20,7 @@
 ---
 
 ### Project Links
-- [Main Repository](https://github.com/adpaolucci/winctl2rust)
+- [Main Repository](https://github.com/TitanHold/winctl2rust)
 - [Project Hub (`guap.ca`)](https://guap.ca/winctl2rust/)
-- [Releases & Checksums](https://github.com/adpaolucci/winctl2rust/releases)
-- [Security Advisories](https://github.com/adpaolucci/winctl2rust/security)
+- [Releases & Checksums](https://github.com/TitanHold/winctl2rust/releases)
+- [Security Advisories](https://github.com/TitanHold/winctl2rust/security)
